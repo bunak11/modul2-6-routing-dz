@@ -1,0 +1,34 @@
+{
+  "todos": [
+    {
+      "title": "закусить",
+      "completed": false,
+      "id": "2"
+    },
+    {
+      "title": "сходить в туалет",
+      "completed": false,
+      "id": "3"
+    },
+    {
+      "title": "снова выпить",
+      "completed": true,
+      "id": "4"
+    },
+    {
+      "title": "бросить курить",
+      "completed": false,
+      "id": "5"
+    },
+    {
+      "title": "а теперь гуляем",
+      "completed": false,
+      "id": "6"
+    },
+    {
+      "id": "c1d3",
+      "title": "поесть",
+      "completed": false
+    }
+  ]
+}

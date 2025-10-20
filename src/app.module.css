@@ -1,0 +1,138 @@
+/* src/App.module.css */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 18px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 14px;
+  color: #222;
+}
+
+.addForm {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.button {
+  padding: 8px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.sortButton {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+}
+
+/* Список карточек */
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  background: #fafafa;
+}
+
+/* левая часть карточки: чекбокс + заголовок */
+.cardLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+/* чекбокс чуть крупнее */
+.checkbox {
+  width: 18px;
+  height: 18px;
+}
+
+/* заголовок — ОДНА СТРОКА, обрезается с многоточием */
+.cardTitle {
+  display: inline-block;
+  max-width: calc(100% - 40px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #111;
+  text-decoration: none;
+}
+
+/* на главной — при completed можем зачёркивать */
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* страница задачи */
+.taskCard {
+  margin-top: 12px;
+  padding: 14px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.fullTitle {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* кнопка Назад */
+.backBtn {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+/* удаление */
+.deleteButton {
+  padding: 8px 12px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.deleteButton:hover {
+  background: #c82333;
+}
